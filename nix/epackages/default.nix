@@ -34,7 +34,6 @@ in with epkgs; [
   diff-hl
   diffview
   diminish
-  direnv
   dirvish
   dockerfile-mode
   doom-modeline
