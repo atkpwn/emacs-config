@@ -29,7 +29,6 @@ in with epkgs; [
   corfu
   dape
   dashboard
-  deno-ts-mode
   devdocs
   diff-hl
   diffview
@@ -55,6 +54,7 @@ in with epkgs; [
   highlight-indentation
   jinx
   jq-format
+  just-ts-mode
   kotlin-mode
   lean4-mode
   ligature
@@ -84,6 +84,7 @@ in with epkgs; [
   popper
   project-treemacs
   protobuf-ts-mode
+  racket-mode
   rainbow-delimiters
   rg
   selected

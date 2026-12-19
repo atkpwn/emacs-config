@@ -61,6 +61,8 @@ in {
       bash-language-server
 
       helm-ls
+
+      tree-sitter-grammars.tree-sitter-just
     ]
     ++ dictionaries;
   };

@@ -902,6 +902,10 @@ targets."
 (use-package flycheck-clojure
   :no-require t)
 
+(use-package racket-mode)
+
+(use-package just-ts-mode)
+
 (use-package nix-ts-mode
   :mode ("\\.nix\\'" "\\.nix.in\\'")
   :hook

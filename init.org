@@ -1041,6 +1041,17 @@
        :no-require t)
    #+end_src
 
+** Racket
+   See https://www.racket-mode.com
+   #+begin_src emacs-lisp
+     (use-package racket-mode)
+   #+end_src
+
+** Just
+   #+begin_src emacs-lisp
+     (use-package just-ts-mode)
+   #+end_src
+
 ** Nix
    See https://github.com/NixOS/nix-mode/blob/master/nix-mode.org
    #+begin_src emacs-lisp
