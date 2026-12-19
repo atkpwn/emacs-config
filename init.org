@@ -1426,6 +1426,15 @@
        )
    #+end_src
 
+** SQL
+*** Auto-capitalize keywords
+    Capitalize SQL keywords as you type.  See [[file:lisp/sql-capitalize.el]].
+    #+begin_src emacs-lisp
+      (use-package sql-capitalize
+        :load-path "lisp"
+        :hook ((sql-mode sql-interactive-mode) . sql-capitalize-mode))
+    #+end_src
+
 ** Lean
    #+begin_src emacs-lisp
      (use-package lean4-mode

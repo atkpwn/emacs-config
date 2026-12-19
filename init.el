@@ -1133,6 +1133,9 @@ targets."
   (grip-command 'go-grip) ;; auto, grip, go-grip or mdopen
   ;; (grip-preview-use-webkit t)
   )
+(use-package sql-capitalize
+  :load-path "lisp"
+  :hook ((sql-mode sql-interactive-mode) . sql-capitalize-mode))
 
 (use-package lean4-mode
   :commands lean4-mode
